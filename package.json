@@ -1,8 +1,8 @@
 {
-  "name": "vm2026",
+  "name": "jersey-bot",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Bot that adds a Torshov Sport WC 2026 jersey to your cart the instant it drops, via direct GraphQL API calls.",
+  "main": "start.js",
   "scripts": {
     "start": "node start.js",
     "bot": "node bot.js",
