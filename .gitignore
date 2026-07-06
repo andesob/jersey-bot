@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Captured network traffic — contains session tokens, cookies, emails,
+# and other personal data from real requests. Never commit.
+captured-requests.json
+
+# Logs / OS cruft
+*.log
+.DS_Store
+Thumbs.db

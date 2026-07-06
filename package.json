@@ -1,0 +1,23 @@
+{
+  "name": "vm2026",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node start.js",
+    "bot": "node bot.js",
+    "recon": "node recon.js",
+    "test-run": "node test-run.js",
+    "test-failure": "node test-failure.js",
+    "check-print": "node check-print.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@playwright/test": "^1.61.1",
+    "enquirer": "^2.4.1",
+    "playwright": "^1.61.1"
+  }
+}
